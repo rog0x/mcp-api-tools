@@ -1,4 +1,3 @@
-[![MCP Server](https://glama.ai/mcp/servers/rog0x/mcp-api-tools/badges/score.svg)](https://glama.ai/mcp/servers/rog0x/mcp-api-tools)
 
 # @rog0x/mcp-api-tools
 
